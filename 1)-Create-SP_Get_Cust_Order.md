@@ -1,8 +1,4 @@
--- =============================================
--- Author:		<Author,,Name>
--- Create date: <Create Date,,>
--- Description:	<Description,,>
--- =============================================
+Step # 2 
 CREATE PROCEDURE [dbo].[SP_Get_Cust_Order]
 	-- Add the parameters for the stored procedure here
 	 
