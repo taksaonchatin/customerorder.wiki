@@ -1,4 +1,4 @@
-Step # 2 
+---- Copy below code -----
 CREATE PROCEDURE [dbo].[SP_Get_Cust_Order]
 	-- Add the parameters for the stored procedure here
 	 
